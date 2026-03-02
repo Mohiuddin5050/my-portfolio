@@ -1,0 +1,44 @@
+[
+  {
+     "id": "1",
+    "name": "digital-life-lessons",
+    "image": "https://i.ibb.co/B5Dr3jfS/Life-lessons.png",
+    "tech": ["React", "Node.js", "Express", "MongoDB", "Firebase", "MongoDB Atlas", "Tailwind", "React Query", "SweetAlert2", "React Toastify", "Stripe (for premium features)"],
+    "description":
+      "Digital Life Lesson is a modern web platform where users can share meaningful life experiences, learn from others, and build a positive knowledge-sharing community. The platform supports free and premium content, community reporting, and admin moderation tools to maintain quality and safety.",
+    "live": "https://digital-life-lessions.web.app/",
+    "github": "https://github.com/Mohiuddin5050/digital-life-lessons",
+    "challenges":
+      "Implementing secure authentication, managing global state efficiently.",
+    "future":
+      "Integrate payment gateway, improve performance optimization, and add advanced filtering system."
+  },
+  {
+    "id": "2",
+    "name": "EcoTrack",
+    "image": "https://i.ibb.co/Ljx6T3Q/sakib.png",
+    "tech": ["React", "Firebase", "Tailwind", "React Toastify", "MongoDB Atlas"],
+    "description":
+      "A full-stack web application that empowers individuals to track their environmental impact, join sustainability challenges, and connect with like-minded eco-warriors.",
+    "live": "https://eco-track-e97da.web.app/",
+    "github": "https://github.com/Mohiuddin5050/eco-track-client",
+    "challenges":
+      "Role-based authentication and building protected routes.",
+    "future":
+      "Real-time notification system."
+  },
+  {
+    "id": "3",
+    "name": "SKToyShop",
+    "image": "https://i.ibb.co/h1Bj1QpH/Screenshot-3.png",
+    "tech": ["React", "Tailwind", "AOS Animation", "Firebase"],
+    "description":
+      "A vibrant and playful online marketplace for kids' toys, encouraging families to discover and support local toy sellers.. Users can log in, browse toys, view detailed info, and leave feedback or ratings for toys they want to buy for their kids.",
+    "live": "https://sk-toy-shop.web.app/",
+    "github": "https://github.com/Mohiuddin5050/sk-toy-shop",
+    "challenges":
+      "Users can log in, browse toys, view detailed info, and leave feedback or ratings for toys they want to buy for their kids.",
+    "future":
+      "Improve performance optimization."
+  }
+]
